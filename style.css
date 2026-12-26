@@ -21,3 +21,5 @@ dialog{width:min(92%,480px);overflow-y:auto}dialog::backdrop{background:#060518c
 .profile strong{display:inline-block;margin-left:6px;padding:0 8px;color:#ffc295;background:#ffb28318;border-radius:5px;font-size:14px}
 #about a:hover{text-decoration:underline;text-underline-offset:4px}
 @media(max-width:520px){.profile{grid-template-columns:1fr;gap:5px}.profile dd+dt{margin-top:10px}.profile dd{padding-left:27px;overflow-wrap:anywhere}}
+
+.airport{display:block;width:100%;height:auto}.card .airport{aspect-ratio:1.68;object-fit:cover}

@@ -10,11 +10,13 @@ projects.forEach(([name,category,repo,stack,summary,description],index)=>{
  card.className='card'
  card.dataset.category=category
  const greenhouse=repo==='stm32-greenhouse'
- const cover= greenhouse ? '<img class="board" src="greenhouse.jpg" alt="温室大棚控制板实物，配有 OLED 屏和三路继电器">' : '<div class="cover" style="background-position:' + ['0% 17%', '0% 83%'][index] + '"></div>'
+ const aero=repo==='AeroLab-Dev'
+ const cover= aero ? '<img class="airport" src="aerolab.png" alt="云端造物局的像素机场，包含设计工坊、塔台、虚拟风洞和试飞跑道">' :
+ greenhouse ? '<img class="board" src="greenhouse.jpg" alt="温室大棚控制板实物，配有 OLED 屏和三路继电器">' : '<div class="cover" style="background-position:0% 83%"></div>'
  card.innerHTML=cover+'<div class="copy"><small>0'+(index+1)+' / '+category+'</small><h3>'+name+'<span>↗</span></h3><p>'+summary+'</p><em>'+stack+'</em></div>'
  card.onclick=()=>{
  const link='<a class="cta" href="https://github.com/72621/'+repo+'">'+(greenhouse?'私有仓库（需授权）':'查看仓库')+' ↗</a>'
- const photo=greenhouse?' <a class="photo-link" href="greenhouse.jpg">查看实物原图 ↗</a>':''
+ const photo=aero?' <a class="photo-link" href="aerolab.png">查看原图 ↗</a>':greenhouse?' <a class="photo-link" href="greenhouse.jpg">查看实物原图 ↗</a>':''
  $('#detail').innerHTML=cover+'<div class="copy"><small>'+stack+'</small><h2 id="title">'+name+'</h2><p>'+summary+description+'</p>'+link+photo+'</div>'
  modal.showModal()
  }
