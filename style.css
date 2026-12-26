@@ -13,3 +13,11 @@ dialog{width:min(92%,480px);overflow-y:auto}dialog::backdrop{background:#060518c
 .board{display:block;width:100%;aspect-ratio:1.68;object-fit:cover;object-position:50% 47%}dialog .board{height:38vh;object-fit:contain;background:#100e20}.card:not([hidden]){display:flex;flex-direction:column}.card .cover{width:100%}.card .copy{width:100%;display:flex;flex:1;flex-direction:column}.card em{margin-top:auto}
 
 .photo-link{display:inline-block;padding:16px 8px 6px;color:#ffcca8;font-size:14px;text-decoration:underline;text-underline-offset:4px}
+
+.profile{display:grid;grid-template-columns:max-content 1fr;align-items:baseline;gap:14px 24px;margin:24px 0;font-size:15px}
+.profile dt{display:flex;align-items:center;gap:9px;color:#c9b7fa}
+.profile svg{width:18px;fill:none;stroke:currentColor;stroke-width:1.6}
+.profile dd{margin:0;line-height:1.8}
+.profile strong{display:inline-block;margin-left:6px;padding:0 8px;color:#ffc295;background:#ffb28318;border-radius:5px;font-size:14px}
+#about a:hover{text-decoration:underline;text-underline-offset:4px}
+@media(max-width:520px){.profile{grid-template-columns:1fr;gap:5px}.profile dd+dt{margin-top:10px}.profile dd{padding-left:27px;overflow-wrap:anywhere}}
