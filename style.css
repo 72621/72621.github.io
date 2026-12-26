@@ -11,3 +11,5 @@ dialog{width:min(92%,480px);overflow-y:auto}dialog::backdrop{background:#060518c
 
 
 .board{display:block;width:100%;aspect-ratio:1.68;object-fit:cover;object-position:50% 47%}dialog .board{height:38vh;object-fit:contain;background:#100e20}.card:not([hidden]){display:flex;flex-direction:column}.card .cover{width:100%}.card .copy{width:100%;display:flex;flex:1;flex-direction:column}.card em{margin-top:auto}
+
+.photo-link{display:inline-block;padding:16px 8px 6px;color:#ffcca8;font-size:14px;text-decoration:underline;text-underline-offset:4px}
